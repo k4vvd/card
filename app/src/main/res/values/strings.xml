@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Card</string>
+    <string name="full_name">Иван Иванов</string>
+    <string name="title">Разработчик Android</string>
+    <string name="phone_number">+7 (999) 123-45-67</string>
+    <string name="social_handle">ivan_dev@</string>
+    <string name="email_address">ivan@example.com</string>
+    <string name="photo_description">Фото профиля</string>
+</resources>
